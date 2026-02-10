@@ -1,0 +1,18 @@
+# .prettierignore
+# depedencies
+node_modules/
+package-lock.json
+yarn.lockpnpm-lock.yaml
+
+#build output
+dist/
+build/
+coverage/
+
+# configs
+.vscode/
+.idea/
+.env
+*.min.js
+
+./style/normalize.css
